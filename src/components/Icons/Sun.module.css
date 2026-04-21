@@ -1,0 +1,47 @@
+.container {
+  display: inline-flex;
+  width: 100%;
+  height: 100%;
+}
+
+.sunCore {
+  fill: #fbbf24;
+  animation: pulse 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.rays {
+  stroke: #f59e0b; 
+  stroke-width: 2;
+  stroke-linecap: round;
+  transform-origin: center;
+
+  animation: rotate 12s linear infinite;
+}
+
+.static .sunCore,
+.static .rays {
+  animation: none !important;
+  transform: none !important;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+}

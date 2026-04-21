@@ -1,0 +1,44 @@
+.content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mapTopContent {
+  width: 100%;
+  display: flex;
+  position: absolute;
+  z-index: 1;
+}
+
+.btnIntoMap {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(48, 52, 54);
+  border-radius: 100%;
+  margin: 5px;
+  /* Центрируем содержимое */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.fullMap:hover {
+  background-color: rgb(68, 72, 74); /* Эффект при наведении */
+}
+
+.icon {
+  stroke: #94a3b8; /* Цвет иконки (Slate-400) */
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 426px) {
+  .mapTopContent {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,86 @@
+.container {
+  display: inline-flex;
+}
+
+.cloudBase {
+  fill: #94a3b8;
+  animation: float 4s ease-in-out infinite;
+}
+
+.rainDrop {
+  stroke: #3b82f6;
+  stroke-width: 2;
+  stroke-linecap: round;
+
+  animation: rain 1.2s linear infinite;
+}
+
+.drop2 {
+  animation-delay: 0.4s;
+}
+.drop3 {
+  animation-delay: 0.8s;
+}
+
+.static .cloudBase,
+.static .rainDrop {
+  animation: none !important;
+  transform: none !important;
+}
+
+@keyframes rain {
+  0% {
+    transform: translateY(-5px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(5px);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+.flake {
+  stroke: #bae6fd;
+  stroke-width: 0.8;
+  stroke-linecap: round;
+  animation: snowfall 2s ease-in-out infinite;
+}
+
+.rainDrops {
+  animation: drop 1.5s infinite ease-in-out;
+  transform-origin: center;
+}
+
+.delay {
+  animation-delay: 0.7s;
+}
+
+@keyframes drop {
+  0% {
+    transform: translateY(-2px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(4px);
+    opacity: 0;
+  }
+}

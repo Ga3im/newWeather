@@ -1,0 +1,20 @@
+.cloudBase {
+  fill: #ffffff; 
+  animation: float 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.static .cloudBase {
+  animation: none !important;
+  transform: none !important;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-2px) scale(1.03); 
+  }
+}

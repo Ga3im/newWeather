@@ -1,0 +1,157 @@
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 15px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 200px;
+  font-family: sans-serif;
+  place-self: center;
+}
+
+.title {
+  font-size: 12px;
+  opacity: 0.7;
+  margin: 0 0 20px 0;
+  font-weight: 500;
+}
+
+.visualContainer {
+  position: relative;
+  margin: 0 10px;
+  overflow: hidden;
+}
+
+.arcSvg {
+  width: 100%;
+  height: auto;
+}
+
+.arcPathBackground {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.arcPathFill {
+  fill: none;
+  stroke: #ffce54;
+  stroke-width: 2;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.5s ease;
+}
+
+.sunFollower {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #ffce54;
+  border-radius: 50%;
+  transform: translate(-50%, 50%);
+  box-shadow: 0 0 15px #ffce54;
+  z-index: 2;
+  transition: all 0.5s ease;
+}
+
+.sunHalo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  background: rgba(255, 206, 84, 0.2);
+  border-radius: 50%;
+  filter: blur(4px);
+}
+
+.moon {
+  position: absolute;
+  transform: translateX(-50%);
+  left: 50%;
+  top: 12px;
+}
+
+.currentTime {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 13px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 3px 8px;
+  display: inline-block;
+}
+.currentTimeNight {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 13px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 3px 8px;
+  display: inline-block;
+}
+
+.horizonLine {
+  position: absolute;
+  bottom: 12px;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.timeBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 11px;
+  opacity: 0.6;
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.durationValue {
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+@media (max-width: 426px) {
+  .card {
+    padding: 10px;
+  }
+  .title {
+    margin: 0;
+  }
+  .currentTime {
+    top: -60px;
+    font-size: 10px;
+  }
+  .value {
+    font-size: 12px;
+  }
+  .durationValue {
+    font-size: 10px;
+  }
+}

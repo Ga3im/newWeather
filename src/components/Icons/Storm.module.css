@@ -1,0 +1,80 @@
+.container {
+  display: inline-flex;
+
+}
+
+.cloudBase {
+  fill: #475569; 
+  animation: float 4s ease-in-out infinite;
+}
+
+.rainDrop {
+  stroke: #3b82f6;
+  stroke-width: 2;
+  stroke-linecap: round;
+  animation: rain 1s linear infinite;
+}
+
+.dropRight {
+  animation-delay: 0.5s;
+}
+
+
+.bolt {
+  stroke: #facc15; 
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  animation: flash 3.5s ease-in-out infinite;
+}
+
+.static .bolt {
+  opacity: 1 !important;
+  animation: none !important;
+}
+.static .cloudBase,
+.static .rainDrop {
+  animation: none !important;
+}
+
+@keyframes flash {
+  0%,
+  40%,
+  60%,
+  100% {
+    opacity: 0;
+  }
+  45%,
+  55% {
+    opacity: 1;
+    filter: drop-shadow(0 0 3px #facc15); 
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes rain {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}

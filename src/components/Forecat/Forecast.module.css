@@ -1,0 +1,206 @@
+.container {
+  min-height: 100vh;
+  margin-top: 20px;
+  background-color: #020617;
+}
+
+.daySection {
+  margin-bottom: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px;
+  border-radius: 12px;
+}
+.daySection:last-child {
+  margin-bottom: 0px;
+}
+
+.daySectionLoad {
+  padding-bottom: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px;
+  border-radius: 12px;
+  height: 200px;
+  margin-bottom: 24px;
+}
+.daySectionLoad p {
+  width: 100px;
+  height: 20px;
+  background-color: #f1f5f9;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.05) 25%,
+    rgba(255, 255, 255, 0.12) 50%,
+    rgba(255, 255, 255, 0.05) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+  border: none;
+}
+
+.loadList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.loadList div {
+  min-width: 60px;
+  width: 100%;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+.dayTitle {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #f1f5f9;
+  text-transform: capitalize;
+}
+
+.hourlyList {
+  display: grid;
+  justify-content: start;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  column-gap: 12px;
+  overflow-x: auto;
+}
+
+.hourCard {
+  max-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.hourCardOpen {
+  max-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.time {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  padding-bottom: 10px;
+}
+.temp {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.forecatMain {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.iconContent {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.icon {
+  padding-bottom: 5px;
+  width: 48px;
+  height: 48px;
+}
+
+.forecastMobile {
+  display: none;
+}
+
+.forecastDekstop {
+  display: block;
+}
+.forecastInfo {
+  background: rgba(255, 255, 255, 0.1);
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  padding: 10px;
+  gap: 20px;
+  grid-template-columns: repeat(2, 2fr);
+}
+
+.detailItem {
+  display: flex;
+  padding-bottom: 10px;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detailLabel {
+  font-size: 0.7rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.detailValue {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  place-self: center;
+}
+.windIcon {
+  color: #38bdf8;
+  transition: transform 0.6s ease-out;
+}
+
+.iconContainer {
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  height: 50px;
+}
+
+.iconLoad {
+  width: 50px;
+}
+
+.rays {
+  stroke: #c9c9c9; /* Amber-500 */
+  stroke-width: 2;
+  stroke-linecap: round;
+  transform-origin: center;
+  animation: rotate 4s linear infinite;
+}
+
+@media (max-width: 426px) {
+  .forecastMobile {
+    display: block;
+  }
+  .forecastDekstop {
+    display: none;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
