@@ -90,11 +90,10 @@ export const ForecastList = ({
     }
   };
 
-  console.log(forecastInfo);
 
   return (
     <div className={styles.container}>
-      {!weatherDaysLoading ? (
+      {weatherDaysLoading ? (
         <>
           <div className={styles.daySectionLoad}>
             <p></p>
